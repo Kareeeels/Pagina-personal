@@ -41,7 +41,7 @@ section { padding: 64px 0; scroll-margin-top: calc(var(--nav-height) + 12px); }
 .hero {
   background:
     linear-gradient(135deg, rgba(116,192,255,0.25) 0%, rgba(102,16,242,0.25) 100%),
-    url('assets/images/hero_pool.jpg');
+    url('/assets/images/hero_pool.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
